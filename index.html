@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yanis Enescu — Computer Engineering Student</title>
+<meta name="description" content="Yanis Enescu — Computer Engineering student at Politehnica University of Timișoara, looking for an IT internship.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-gradient" aria-hidden="true"></div>
+<div class="spotlight" aria-hidden="true"></div>
+<div class="space" aria-hidden="true">
+  <canvas class="stars"></canvas>
+  <div class="planet"></div>
+  <div class="asteroids"></div>
+</div>
+
+<pre class="rocket" aria-hidden="true"></pre>
+<pre class="pad" aria-hidden="true"></pre>
+<button class="to-top" aria-label="Back to top">↑</button>
+
+<div class="layout">
+
+  <header class="side">
+    <div>
+      <h1>Yanis Enescu</h1>
+      <p class="role">Computer Engineering Student</p>
+      <p class="intro">Building backend APIs, full-stack web apps and low-level software in C.</p>
+      <div class="badge">Timișoara · on-site</div>
+
+      <nav>
+        <ul class="menu">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#activities">Activities</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="hire" id="contact">
+      <h2>Looking for an intern?</h2>
+      <p>Available for an IT internship in Timișoara. The fastest way to reach me is by email.</p>
+      <div class="hire-actions">
+        <a class="mail" href="mailto:yanis.enescu05@gmail.com">yanis.enescu05@gmail.com</a>
+        <a class="cv" href="Yanis-Enescu-CV.pdf" download>Download full CV ↓</a>
+      </div>
+    </div>
+
+    <div class="socials">
+      <a href="https://github.com/EnescuYanis" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/yanis-enescu-b52647368/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="about" class="about">
+      <h2 class="section-title">About</h2>
+      <p>
+        I am a <strong>Computer Engineering student</strong> at the Faculty of Automation and Computers,
+        <strong>Politehnica University of Timișoara</strong>, with expected graduation in 2028. My projects range from a full-stack web
+        application with a Spring Boot REST API and a React frontend to a chess engine written from scratch in C.
+      </p>
+      <p>
+        I am seeking an IT internship in Timișoara where I can apply these skills in a professional environment,
+        contribute to real projects and continue developing as a software engineer.
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2 class="section-title">Projects</h2>
+      <ul class="list">
+
+        <li class="card">
+          <div class="when">Team project · 2026</div>
+          <div>
+            <h3><a href="https://github.com/EnescuYanis/Bingely" target="_blank" rel="noopener">Bingely <span class="arrow">↗</span></a></h3>
+            <p>A full-stack web app for tracking movies, TV series and anime in one place, with catalogue data
+              from the TMDB and AniList APIs. Built in a team of two: I owned accounts and roles, lists, episode
+              progress, profiles, statistics and the administration area, end to end.</p>
+            <ul>
+              <li>Designed and built the REST endpoints for my features in Spring Boot, plus the React pages that use them.</li>
+              <li>Secured the API with JWT authentication and role-based access (user, moderator, administrator); passwords hashed with BCrypt.</li>
+              <li>Layered Controller → Service → Repository design on PostgreSQL with Spring Data JPA, JUnit tests,
+                GitHub Actions CI and a one-command Docker Compose setup.</li>
+            </ul>
+            <img class="shot" src="images/bingely.jpg" alt="Bingely home page running locally: a featured series and the trending-now row" loading="lazy" width="1000" height="518">
+            <details class="api">
+              <summary>API endpoints I built</summary>
+              <div class="endpoints">
+                <div class="ep"><span class="method">POST</span><code>/api/auth/register · /login</code><span class="what">sign-up and JWT login</span></div>
+                <div class="ep"><span class="method">PUT</span><code>/api/progress/{episodeId}</code><span class="what">mark episodes and seasons watched</span></div>
+                <div class="ep"><span class="method">PATCH</span><code>/api/lists/{id}/items/order</code><span class="what">custom lists, reorder items</span></div>
+                <div class="ep"><span class="method">GET</span><code>/api/stats/me</code><span class="what">personal watch statistics</span></div>
+                <div class="ep"><span class="method">PATCH</span><code>/api/admin/users/{id}/role</code><span class="what">roles and blocking, admin only</span></div>
+              </div>
+            </details>
+            <div class="chips">
+              <span class="chip">Java 21</span><span class="chip">Spring Boot</span><span class="chip">Spring Security · JWT</span>
+              <span class="chip">PostgreSQL</span><span class="chip">React + TypeScript</span><span class="chip">Docker</span>
+            </div>
+          </div>
+        </li>
+
+        <li class="card">
+          <div class="when">Coursework</div>
+          <div>
+            <h3><a href="https://github.com/EnescuYanis/Dungeon-Chess-Engine-C" target="_blank" rel="noopener">Dungeon Chess Engine <span class="arrow">↗</span></a></h3>
+            <p>A complete chess game and engine written from scratch in C, with a dungeon-themed graphical
+              interface built on SDL2 and no game engine.</p>
+            <ul>
+              <li>Full rules: legal-move validation that never leaves the king in check, castling, en passant and promotion.</li>
+              <li>Single-player AI using Minimax with Alpha-Beta pruning, scoring material and center control.</li>
+              <li>Three synchronized windows (board, move log, captured pieces) at 60 FPS, save/load and PGN replay.</li>
+            </ul>
+            <img class="shot" src="images/chess.jpg" alt="Dungeon Chess Engine: the board between the captured-pieces and move-log windows" loading="lazy" width="1000" height="457">
+            <div class="chips">
+              <span class="chip">C (C11)</span><span class="chip">SDL2</span><span class="chip">Minimax · Alpha-Beta</span>
+            </div>
+          </div>
+        </li>
+
+      </ul>
+    </section>
+
+    <section id="skills">
+      <h2 class="section-title">Skills</h2>
+      <div class="skill-groups">
+        <div>
+          <h3>Languages</h3>
+          <div class="chips">
+            <span class="chip">Java</span><span class="chip">C</span><span class="chip">C#</span>
+            <span class="chip">TypeScript</span><span class="chip">JavaScript</span><span class="chip">SQL</span>
+            <span class="chip">HTML &amp; CSS</span>
+          </div>
+        </div>
+        <div>
+          <h3>Tools &amp; frameworks</h3>
+          <div class="chips">
+            <span class="chip">Spring Boot</span><span class="chip">React</span><span class="chip">PostgreSQL</span>
+            <span class="chip">Docker</span><span class="chip">JUnit</span><span class="chip">SDL2</span><span class="chip">.NET</span>
+            <span class="chip">Git &amp; GitHub</span><span class="chip">GitHub Actions</span><span class="chip">Postman</span>
+            <span class="chip">JetBrains Rider</span><span class="chip">VS Code</span><span class="chip">Microsoft Office</span>
+          </div>
+        </div>
+        <div>
+          <h3>Spoken languages</h3>
+          <div class="chips">
+            <span class="chip">Romanian · native</span><span class="chip">English · [level, e.g. B2 / C1]</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2 class="section-title">Education</h2>
+      <ul class="list">
+        <li class="card">
+          <div class="when">2024 — 2028</div>
+          <div>
+            <h3>B.Sc. Computer Engineering</h3>
+            <p>Faculty of Automation and Computers, Politehnica University of Timișoara</p>
+          </div>
+        </li>
+        <li class="card">
+          <div class="when">2024</div>
+          <div>
+            <h3>ECDL / ICDL certification</h3>
+            <p>European Computer Driving Licence: certified digital and office skills.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="activities">
+      <h2 class="section-title">Activities</h2>
+      <ul class="list">
+        <li class="card">
+          <div class="when">2018 — present</div>
+          <div>
+            <h3>Scout</h3>
+            <p>Active member of the scouting movement since 2018. [Your scout group or organization.]</p>
+            <ul>
+              <li>[e.g. organizing camps and outdoor activities]</li>
+              <li>[e.g. leading younger scouts, volunteering or community projects]</li>
+            </ul>
+            <div class="chips">
+              <span class="chip">Teamwork</span><span class="chip">Leadership</span><span class="chip">Organization</span>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
