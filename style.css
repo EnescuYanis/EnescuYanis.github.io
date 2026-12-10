@@ -416,3 +416,6 @@ footer { font-family: var(--mono); font-size: 12px; color: var(--muted); }
 .api summary:hover { border-color: var(--outline-hover); background: rgba(184, 242, 92, 0.05); }
 .api .endpoints { margin-top: 10px; }
 @media print { .api .endpoints { display: grid; } }
+
+.quote { margin-top: 10px; font-size: 13.5px; font-style: italic; color: var(--muted); }
+.quote .cmd { font-family: var(--mono); font-style: normal; color: var(--accent); }
