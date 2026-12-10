@@ -417,5 +417,4 @@ footer { font-family: var(--mono); font-size: 12px; color: var(--muted); }
 .api .endpoints { margin-top: 10px; }
 @media print { .api .endpoints { display: grid; } }
 
-.quote { margin-top: 10px; font-size: 13.5px; font-style: italic; color: var(--muted); }
-.quote .cmd { font-family: var(--mono); font-style: normal; color: var(--accent); }
+.quote { margin-top: 10px; font-size: 14px; font-style: italic; color: var(--muted); opacity: .75; }
